@@ -12,6 +12,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "sync-server": "node server/sync-server.js",
+    "sascha": "electron sascha",
     "icons": "python3 tools/make-icons.py",
     "screenshots": "node tools/screenshot.mjs",
     "cap:add:android": "npx cap add android",

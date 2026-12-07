@@ -1,0 +1,8 @@
+{
+  "name": "sascha-voice",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Minimale Desktop-App (Electron): Sprach-Gespräch mit dem Sascha-Agenten (Mistral Studio)",
+  "type": "commonjs",
+  "main": "main.cjs"
+}
