@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sascha</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #1b1b1b;
+        --panel: #242424;
+        --text: #e8e8e8;
+        --muted: #9a9a9a;
+        --accent: #4cc2ff;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+      }
+      header {
+        padding: 12px 16px;
+        font-size: 18px;
+        font-weight: 600;
+        border-bottom: 1px solid #333;
+      }
+      #status {
+        padding: 6px 16px;
+        font-size: 13px;
+        color: var(--muted);
+        border-bottom: 1px solid #333;
+        min-height: 28px;
+      }
+      #log {
+        flex: 1;
+        overflow-y: auto;
+        padding: 12px 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .msg {
+        max-width: 85%;
+        padding: 8px 12px;
+        border-radius: 12px;
+        white-space: pre-wrap;
+        line-height: 1.4;
+        font-size: 14px;
+      }
+      .msg.user {
+        align-self: flex-end;
+        background: var(--accent);
+        color: #06222f;
+      }
+      .msg.assistant {
+        align-self: flex-start;
+        background: var(--panel);
+      }
+      footer {
+        border-top: 1px solid #333;
+        padding: 10px 12px;
+        display: flex;
+        gap: 8px;
+        align-items: center;
+      }
+      #mic {
+        width: 52px;
+        height: 52px;
+        flex: none;
+        border-radius: 50%;
+        border: none;
+        font-size: 22px;
+        cursor: pointer;
+        background: var(--panel);
+        color: var(--text);
+      }
+      #mic.listening {
+        background: var(--accent);
+        color: #06222f;
+      }
+      #text {
+        flex: 1;
+        padding: 10px 12px;
+        border-radius: 10px;
+        border: 1px solid #3a3a3a;
+        background: var(--panel);
+        color: var(--text);
+        font-size: 14px;
+      }
+      #send {
+        padding: 10px 14px;
+        border-radius: 10px;
+        border: none;
+        background: var(--accent);
+        color: #06222f;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <header>Sascha</header>
+    <div id="status">Bereit</div>
+    <div id="log"></div>
+    <footer>
+      <button id="mic" title="Gedrückt halten zum Sprechen">🎙️</button>
+      <input id="text" type="text" placeholder="Sprechen oder hier tippen …" autocomplete="off" />
+      <button id="send">Senden</button>
+    </footer>
+    <script src="renderer.js"></script>
+  </body>
+</html>
